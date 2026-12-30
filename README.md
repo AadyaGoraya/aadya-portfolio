@@ -1,5 +1,7 @@
 # About Aadya — Personal Portfolio
 
+**Live:** https://aadya-portfolio-five.vercel.app/
+
 A playful, editorial portfolio built with **React + Vite**, inspired by tactile sage paper-grain design systems.
 
 ## Highlights
