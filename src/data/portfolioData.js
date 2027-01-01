@@ -134,34 +134,8 @@ export const PROJECTS = [
     repoLabel: 'GitHub',
   },
   {
-    id: 'nimbus',
-    index: '02',
-    title: 'NIMBUS',
-    subtitle: 'Weather-Aware Mood & Playlist Platform',
-    image: '/assets/projects/nimbus-live.png',
-    imageAlt: 'Live screenshot of the NIMBUS weather-aware mood and playlist app',
-    imageLabel: 'mern-nimbus.vercel.app',
-    isWebFrame: true,
-    summary:
-      'Full-stack MERN app that maps live Open-Meteo WMO weather codes to 8 atmospheric mood profiles and 145 curated tracks with 30s audio previews, 24h/7d forecasts, multi-city comparison, and HTML5 Canvas particle visuals.',
-    highlights: [
-      '5 modular REST route groups secured with JWT + bcrypt, Zod validation, Helmet, reverse-proxy IP rate limiting, and 10 KB payload caps.',
-      '10-min TTL node-cache layer with centralised error handling and graceful fallbacks for cloud IP throttling.',
-      'Interactive Recharts mood/weather analytics plus 13 automated Jest tests covering mood mapping, caching, and unique compound MongoDB indexes.',
-    ],
-    stats: [
-      { value: '145', label: 'Curated tracks' },
-      { value: '8', label: 'Weather mood profiles' },
-      { value: '13', label: 'Automated Jest tests' },
-    ],
-    stack: ['React', 'Vite', 'Node.js', 'Express', 'MongoDB', 'Recharts', 'Jest'],
-    liveUrl: 'https://mern-nimbus.vercel.app/',
-    repoUrl: 'https://github.com/AadyaGoraya/MernNimbus',
-    repoLabel: 'GitHub',
-  },
-  {
     id: 'distress-study',
-    index: '03',
+    index: '02',
     title: 'LLM Evaluation Pipeline',
     subtitle: 'Indirect vs. Explicit Student Distress Study',
     image: '/assets/projects/llm-eval-findings.png',
@@ -186,6 +160,32 @@ export const PROJECTS = [
     repoLabel: 'GitHub',
     footnote:
       'Pilot findings from a small synthetic dataset scored by an automated judge (not clinical validation or ground truth).',
+  },
+  {
+    id: 'nimbus',
+    index: '03',
+    title: 'NIMBUS',
+    subtitle: 'Weather-Aware Mood & Playlist Platform',
+    image: '/assets/projects/nimbus-live.png',
+    imageAlt: 'Live screenshot of the NIMBUS weather-aware mood and playlist app',
+    imageLabel: 'mern-nimbus.vercel.app',
+    isWebFrame: true,
+    summary:
+      'Full-stack MERN app that maps live Open-Meteo WMO weather codes to 8 atmospheric mood profiles and 145 curated tracks with 30s audio previews, 24h/7d forecasts, multi-city comparison, and HTML5 Canvas particle visuals.',
+    highlights: [
+      '5 modular REST route groups secured with JWT + bcrypt, Zod validation, Helmet, reverse-proxy IP rate limiting, and 10 KB payload caps.',
+      '10-min TTL node-cache layer with centralised error handling and graceful fallbacks for cloud IP throttling.',
+      'Interactive Recharts mood/weather analytics plus 13 automated Jest tests covering mood mapping, caching, and unique compound MongoDB indexes.',
+    ],
+    stats: [
+      { value: '145', label: 'Curated tracks' },
+      { value: '8', label: 'Weather mood profiles' },
+      { value: '13', label: 'Automated Jest tests' },
+    ],
+    stack: ['React', 'Vite', 'Node.js', 'Express', 'MongoDB', 'Recharts', 'Jest'],
+    liveUrl: 'https://mern-nimbus.vercel.app/',
+    repoUrl: 'https://github.com/AadyaGoraya/MernNimbus',
+    repoLabel: 'GitHub',
   },
   {
     id: 'gitpulse',
