@@ -187,6 +187,58 @@ export const PROJECTS = [
     footnote:
       'Pilot findings from a small synthetic dataset scored by an automated judge (not clinical validation or ground truth).',
   },
+  {
+    id: 'gitpulse',
+    index: '04',
+    title: 'GitPulse',
+    subtitle: 'GitHub Repo Health & Bus-Factor Analyser',
+    image: '/assets/projects/gitpulse-live.png',
+    imageAlt: 'Live screenshot of GitPulse analyzing react/react repository health and bus factor',
+    imageLabel: 'gitpulse-henna-three.vercel.app',
+    isWebFrame: true,
+    summary:
+      'Client-side developer analytics tool inspecting any public GitHub repository via the live GitHub REST API — scoring bus factor, contributor spread, commit velocity, PR merge latency, stale issues, and CI/docs hygiene.',
+    highlights: [
+      'Computes exact bus factor (minimum devs owning ≥50% of commits) plus normalised Shannon entropy, 12-week velocity with HTTP 202 warmup fallbacks, and median PR merge latency.',
+      'Supports side-by-side repository comparison, shareable ?repo=owner/name links, and one-click GitHub-ready Markdown audit export.',
+      'Includes 15-minute localStorage caching, live rate-limit tracking, optional session-only token support (60 → 5,000 req/hr), 7 node:test unit tests, and GitHub Actions CI.',
+    ],
+    stats: [
+      { value: '6', label: 'Hygiene & health signals' },
+      { value: '7', label: 'node:test unit tests' },
+      { value: '15m', label: 'Client API cache TTL' },
+    ],
+    stack: ['React', 'Vite', 'GitHub REST API', 'node:test', 'GitHub Actions'],
+    liveUrl: 'https://gitpulse-henna-three.vercel.app/',
+    repoUrl: 'https://github.com/AadyaGoraya/gitpulse',
+    repoLabel: 'GitHub',
+  },
+  {
+    id: 'orin',
+    index: '05',
+    title: 'Orin',
+    subtitle: 'Focus Assistant & Manifest V3 Chrome Extension',
+    image: '/assets/projects/orin-live.png',
+    imageAlt: 'Live screenshot of Orin featuring the animated paper-boat traveler mascot',
+    imageLabel: 'orin-jade.vercel.app',
+    isWebFrame: true,
+    summary:
+      'AI-inspired focus companion pairing a Manifest V3 Chrome extension with an interactive 12-chapter web showcase and live client-side sandbox — featuring a custom animated picture-book SVG mascot with cursor-tracking eyes and voice synthesis.',
+    highlights: [
+      'Built the MV3 Chrome extension using tabGroups (amber task groups), declarativeNetRequest dynamic blocking, chrome.alarms, and local-first storage stats.',
+      'Created a full interactive web sandbox simulating natural-language task → tab workspace planning, 25/45/60m focus timer with chime, and custom distraction blocklists.',
+      'Designed Orin’s hand-crafted SVG mascot with subtle paper-grain texture, blinking/talking animations, and multi-mode Web Speech + Web Audio voices.',
+    ],
+    stats: [
+      { value: 'MV3', label: 'Chrome extension' },
+      { value: '12', label: 'Interactive chapters' },
+      { value: '3', label: 'Voice synthesis modes' },
+    ],
+    stack: ['React', 'Vite', 'Chrome MV3', 'declarativeNetRequest', 'SVG / Web Audio'],
+    liveUrl: 'https://orin-jade.vercel.app/',
+    repoUrl: 'https://github.com/AadyaGoraya/orin',
+    repoLabel: 'GitHub',
+  },
 ];
 
 export const EXPERIENCE = [
@@ -242,5 +294,5 @@ export const SKILLS = [
   { label: 'Languages', items: 'Python, Java, TypeScript, JavaScript, SQL, HTML, CSS' },
   { label: 'Frameworks & UI', items: 'Next.js 15, React, Node.js, Express.js, Tailwind CSS, ShadCN UI, Recharts' },
   { label: 'Databases & APIs', items: 'MongoDB (Mongoose), PostgreSQL, MySQL, REST APIs, JWT Auth, Zod' },
-  { label: 'Tools & Testing', items: 'Git/GitHub, Vercel, Jest, Pytest, ESLint, Vite, Cursor, AI Agents & LLMs' },
+  { label: 'Tools & Testing', items: 'Git/GitHub, GitHub Actions, Vercel, Jest, Pytest, node:test, ESLint, Vite, Cursor, AI Agents & LLMs' },
 ];

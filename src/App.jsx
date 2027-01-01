@@ -317,7 +317,7 @@ export default function App() {
             <div>
               <span className="mono-label">02 · Selected work</span>
               <h2 className="section-heading">
-                Three things I’ve <em>built &amp; shipped.</em>
+                Five things I’ve <em>built &amp; shipped.</em>
               </h2>
             </div>
             <p className="section-intro" style={{ marginTop: 0 }}>
@@ -358,7 +358,7 @@ export default function App() {
 
                 <div className="project-info-col">
                   <div className="project-index-line">
-                    <span className="mono-label">{project.index} / 03</span>
+                    <span className="mono-label">{project.index} / {String(PROJECTS.length).padStart(2, '0')}</span>
                   </div>
                   <h3 className="project-title">{project.title}</h3>
                   <p className="project-subtitle">{project.subtitle}</p>
